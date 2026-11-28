@@ -1,67 +1,67 @@
 {
-  "n_postings": 12794,
+  "n_postings": 12819,
   "n_features": 69,
-  "n_test": 2559,
-  "baseline_mae": 44676,
-  "mae": 37290,
-  "r2": 0.29,
-  "mae_improvement_pct": 16.5,
+  "n_test": 2564,
+  "baseline_mae": 45022,
+  "mae": 37553,
+  "r2": 0.276,
+  "mae_improvement_pct": 16.6,
   "premiums": [
     {
       "skill": "Vertex AI",
-      "delta": 56843
+      "delta": 68885
     },
     {
       "skill": "Looker",
-      "delta": 40440
-    },
-    {
-      "skill": "BigQuery",
-      "delta": 30330
+      "delta": 35208
     },
     {
       "skill": "Machine Learning",
-      "delta": 26893
+      "delta": 27363
+    },
+    {
+      "skill": "BigQuery",
+      "delta": 26159
     },
     {
       "skill": "Experimentation",
-      "delta": 25420
-    },
-    {
-      "skill": "Java",
-      "delta": 19554
-    },
-    {
-      "skill": "REST APIs",
-      "delta": 18891
+      "delta": 23453
     },
     {
       "skill": "Statistics",
-      "delta": 15634
+      "delta": 19119
     },
     {
-      "skill": "Generative AI",
-      "delta": 15628
+      "skill": "Java",
+      "delta": 18537
     },
     {
-      "skill": "TensorFlow",
-      "delta": 14651
+      "skill": "Git",
+      "delta": 15226
     },
     {
-      "skill": "scikit-learn",
-      "delta": -24216
+      "skill": "REST APIs",
+      "delta": 14169
+    },
+    {
+      "skill": "R",
+      "delta": 13316
+    },
+    {
+      "skill": "PyTorch",
+      "delta": -24720
     },
     {
       "skill": "Data Visualization",
-      "delta": -24935
+      "delta": -25317
     },
     {
       "skill": "MLOps",
-      "delta": -32941
+      "delta": -33304
     },
     {
       "skill": "SAS",
-      "delta": -37980
+      "delta": -39310
     }
   ]
 }
