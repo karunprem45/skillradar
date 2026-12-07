@@ -2,9 +2,40 @@
   "k": 6,
   "clusters": [
     {
+      "label": "Data Engineer",
+      "size": 2285,
+      "median_salary": 124799,
+      "top_skills": [
+        {
+          "skill": "SQL",
+          "share": 40
+        },
+        {
+          "skill": "Python",
+          "share": 27
+        },
+        {
+          "skill": "Snowflake",
+          "share": 21
+        },
+        {
+          "skill": "ETL",
+          "share": 21
+        },
+        {
+          "skill": "AWS",
+          "share": 20
+        },
+        {
+          "skill": "Databricks",
+          "share": 20
+        }
+      ]
+    },
+    {
       "label": "Learning Machine",
-      "size": 2236,
-      "median_salary": 189566,
+      "size": 1946,
+      "median_salary": 173862,
       "top_skills": [
         {
           "skill": "Machine Learning",
@@ -12,170 +43,77 @@
         },
         {
           "skill": "LLMs",
+          "share": 5
+        },
+        {
+          "skill": "Generative AI",
+          "share": 5
+        },
+        {
+          "skill": "NLP",
           "share": 3
         },
         {
           "skill": "Python",
-          "share": 2
-        },
-        {
-          "skill": "NLP",
-          "share": 2
-        },
-        {
-          "skill": "MLOps",
-          "share": 1
+          "share": 3
         },
         {
           "skill": "Experimentation",
           "share": 1
-        }
-      ]
-    },
-    {
-      "label": "Data Engineer",
-      "size": 1389,
-      "median_salary": 135769,
-      "top_skills": [
-        {
-          "skill": "SQL",
-          "share": 41
-        },
-        {
-          "skill": "Python",
-          "share": 34
-        },
-        {
-          "skill": "Databricks",
-          "share": 30
-        },
-        {
-          "skill": "ETL",
-          "share": 29
-        },
-        {
-          "skill": "AWS",
-          "share": 28
-        },
-        {
-          "skill": "Snowflake",
-          "share": 26
         }
       ]
     },
     {
       "label": "Data Scientist",
-      "size": 1385,
-      "median_salary": 162301,
+      "size": 1859,
+      "median_salary": 162321,
       "top_skills": [
         {
           "skill": "Machine Learning",
-          "share": 72
+          "share": 67
+        },
+        {
+          "skill": "Python",
+          "share": 21
+        },
+        {
+          "skill": "LLMs",
+          "share": 19
         },
         {
           "skill": "Statistics",
-          "share": 21
-        },
-        {
-          "skill": "Python",
-          "share": 16
-        },
-        {
-          "skill": "Experimentation",
-          "share": 12
-        },
-        {
-          "skill": "SQL",
-          "share": 9
-        },
-        {
-          "skill": "LLMs",
-          "share": 7
-        }
-      ]
-    },
-    {
-      "label": "Data Analyst",
-      "size": 803,
-      "median_salary": 100250,
-      "top_skills": [
-        {
-          "skill": "SQL",
-          "share": 37
-        },
-        {
-          "skill": "Data Governance",
-          "share": 21
-        },
-        {
-          "skill": "Power BI",
-          "share": 17
-        },
-        {
-          "skill": "Snowflake",
-          "share": 15
-        },
-        {
-          "skill": "Python",
-          "share": 14
-        },
-        {
-          "skill": "Tableau",
-          "share": 14
-        }
-      ]
-    },
-    {
-      "label": "Ai Engineer",
-      "size": 778,
-      "median_salary": 155363,
-      "top_skills": [
-        {
-          "skill": "Machine Learning",
-          "share": 61
+          "share": 19
         },
         {
           "skill": "Generative AI",
-          "share": 56
+          "share": 18
         },
         {
-          "skill": "LLMs",
-          "share": 36
-        },
-        {
-          "skill": "Python",
-          "share": 22
-        },
-        {
-          "skill": "AWS",
-          "share": 14
-        },
-        {
-          "skill": "RAG",
-          "share": 12
+          "skill": "Experimentation",
+          "share": 11
         }
       ]
     },
     {
       "label": "Data Java",
-      "size": 526,
-      "median_salary": 136933,
+      "size": 502,
+      "median_salary": 140571,
       "top_skills": [
         {
           "skill": "Java",
-          "share": 78
+          "share": 81
         },
         {
           "skill": "Python",
-          "share": 41
+          "share": 38
         },
         {
           "skill": "SQL",
-          "share": 34
+          "share": 31
         },
         {
           "skill": "Machine Learning",
-          "share": 25
+          "share": 26
         },
         {
           "skill": "Git",
@@ -183,7 +121,49 @@
         },
         {
           "skill": "NLP",
-          "share": 13
+          "share": 14
+        }
+      ]
+    },
+    {
+      "label": "Machine Learning",
+      "size": 341,
+      "median_salary": 205772,
+      "top_skills": [
+        {
+          "skill": "Machine Learning",
+          "share": 100
+        },
+        {
+          "skill": "AWS",
+          "share": 2
+        },
+        {
+          "skill": "Python",
+          "share": 2
+        },
+        {
+          "skill": "Azure",
+          "share": 1
+        },
+        {
+          "skill": "LLMs",
+          "share": 1
+        },
+        {
+          "skill": "PyTorch",
+          "share": 1
+        }
+      ]
+    },
+    {
+      "label": "Engineer Ic",
+      "size": 209,
+      "median_salary": 223764,
+      "top_skills": [
+        {
+          "skill": "Machine Learning",
+          "share": 100
         }
       ]
     }
