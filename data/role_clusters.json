@@ -3,8 +3,8 @@
   "clusters": [
     {
       "label": "Learning Machine",
-      "size": 2538,
-      "median_salary": 188400,
+      "size": 2549,
+      "median_salary": 188372,
       "top_skills": [
         {
           "skill": "Machine Learning",
@@ -34,12 +34,12 @@
     },
     {
       "label": "Data Scientist",
-      "size": 1922,
-      "median_salary": 163209,
+      "size": 1842,
+      "median_salary": 163638,
       "top_skills": [
         {
           "skill": "Machine Learning",
-          "share": 66
+          "share": 68
         },
         {
           "skill": "Python",
@@ -47,81 +47,112 @@
         },
         {
           "skill": "Statistics",
-          "share": 19
+          "share": 20
         },
         {
           "skill": "LLMs",
-          "share": 18
+          "share": 19
         },
         {
           "skill": "Generative AI",
-          "share": 17
+          "share": 18
         },
         {
-          "skill": "SQL",
+          "skill": "Experimentation",
           "share": 11
         }
       ]
     },
     {
       "label": "Data Engineer",
-      "size": 1177,
-      "median_salary": 129286,
+      "size": 1592,
+      "median_salary": 115000,
       "top_skills": [
         {
           "skill": "SQL",
-          "share": 52
-        },
-        {
-          "skill": "Databricks",
-          "share": 35
+          "share": 49
         },
         {
           "skill": "Python",
-          "share": 34
-        },
-        {
-          "skill": "ETL",
-          "share": 33
+          "share": 27
         },
         {
           "skill": "Snowflake",
-          "share": 28
-        },
-        {
-          "skill": "Azure",
           "share": 22
-        }
-      ]
-    },
-    {
-      "label": "Data Analyst",
-      "size": 777,
-      "median_salary": 99905,
-      "top_skills": [
-        {
-          "skill": "SQL",
-          "share": 36
         },
         {
-          "skill": "Data Governance",
+          "skill": "ETL",
           "share": 21
         },
         {
           "skill": "Power BI",
-          "share": 17
+          "share": 13
         },
         {
-          "skill": "Tableau",
-          "share": 15
+          "skill": "Data Governance",
+          "share": 11
+        }
+      ]
+    },
+    {
+      "label": "Data Engineer \u00b7 AWS",
+      "size": 436,
+      "median_salary": 150214,
+      "top_skills": [
+        {
+          "skill": "AWS",
+          "share": 100
         },
         {
           "skill": "Python",
-          "share": 14
+          "share": 33
+        },
+        {
+          "skill": "Spark",
+          "share": 20
         },
         {
           "skill": "Snowflake",
-          "share": 14
+          "share": 18
+        },
+        {
+          "skill": "SQL",
+          "share": 17
+        },
+        {
+          "skill": "ETL",
+          "share": 15
+        }
+      ]
+    },
+    {
+      "label": "Data Engineer \u00b7 Databricks",
+      "size": 413,
+      "median_salary": 137303,
+      "top_skills": [
+        {
+          "skill": "Databricks",
+          "share": 84
+        },
+        {
+          "skill": "Azure",
+          "share": 47
+        },
+        {
+          "skill": "Spark",
+          "share": 28
+        },
+        {
+          "skill": "SQL",
+          "share": 28
+        },
+        {
+          "skill": "Python",
+          "share": 22
+        },
+        {
+          "skill": "ETL",
+          "share": 20
         }
       ]
     },
@@ -153,37 +184,6 @@
         {
           "skill": "CI/CD",
           "share": 8
-        }
-      ]
-    },
-    {
-      "label": "Data Engineer \u00b7 AWS",
-      "size": 396,
-      "median_salary": 155790,
-      "top_skills": [
-        {
-          "skill": "AWS",
-          "share": 100
-        },
-        {
-          "skill": "Python",
-          "share": 34
-        },
-        {
-          "skill": "Spark",
-          "share": 21
-        },
-        {
-          "skill": "SQL",
-          "share": 16
-        },
-        {
-          "skill": "ETL",
-          "share": 15
-        },
-        {
-          "skill": "Snowflake",
-          "share": 11
         }
       ]
     }
