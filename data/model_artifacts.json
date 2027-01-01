@@ -1,67 +1,67 @@
 {
-  "n_postings": 14595,
+  "n_postings": 14605,
   "n_features": 71,
-  "n_test": 2919,
-  "baseline_mae": 46101,
-  "mae": 37885,
-  "r2": 0.281,
+  "n_test": 2921,
+  "baseline_mae": 45264,
+  "mae": 37222,
+  "r2": 0.294,
   "mae_improvement_pct": 17.8,
   "premiums": [
     {
       "skill": "Vertex AI",
-      "delta": 74665
+      "delta": 71657
     },
     {
       "skill": "Looker",
-      "delta": 36811
-    },
-    {
-      "skill": "BigQuery",
-      "delta": 28427
+      "delta": 34169
     },
     {
       "skill": "Machine Learning",
-      "delta": 28074
+      "delta": 28489
+    },
+    {
+      "skill": "BigQuery",
+      "delta": 27725
     },
     {
       "skill": "Experimentation",
-      "delta": 22658
-    },
-    {
-      "skill": "REST APIs",
-      "delta": 21172
+      "delta": 22392
     },
     {
       "skill": "Java",
-      "delta": 19799
+      "delta": 20731
+    },
+    {
+      "skill": "Git",
+      "delta": 14706
+    },
+    {
+      "skill": "TensorFlow",
+      "delta": 14176
     },
     {
       "skill": "Statistics",
-      "delta": 14822
+      "delta": 14041
     },
     {
-      "skill": "R",
-      "delta": 10823
+      "skill": "REST APIs",
+      "delta": 13432
     },
     {
-      "skill": "AWS",
-      "delta": 10622
+      "skill": "scikit-learn",
+      "delta": -24567
     },
     {
-      "skill": "Data Visualization",
-      "delta": -22021
-    },
-    {
-      "skill": "Tableau",
-      "delta": -22646
+      "skill": "PyTorch",
+      "delta": -25360
     },
     {
       "skill": "MLOps",
-      "delta": -30493
+      "delta": -31683
     },
     {
       "skill": "SAS",
-      "delta": -45457
+      "delta": -49301
     }
   ]
 }
